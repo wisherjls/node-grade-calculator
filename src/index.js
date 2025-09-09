@@ -20,3 +20,12 @@ const calculateLetterGrade = (percentGrade) => {
   }
   return "F";
 };
+
+// Test cases
+const testGrades = [95, 87, 74, 58, 92, 68];
+
+// Run tests and display results
+for (const percentGrade of testGrades) {
+  const letter = calculateLetterGrade(percentGrade);
+  console.info(`Grade ${percentGrade}%: ${letter}`);
+}
